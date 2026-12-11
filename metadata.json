@@ -1,0 +1,6 @@
+{
+  "name": "Terminal",
+  "description": "Universal Ubuntu Linux userspace for Android with authorized Chroot and unprivileged PRoot backends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
